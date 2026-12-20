@@ -84,7 +84,7 @@ The receptor was held rigid and stripped of water. Each ligand was docked once w
 
 ## Software and AI assistance
 
-The docking work used PyMOL, Open Babel and AutoDock Vina. [Antigravity](https://antigravity.google/) was used to generate decoy compounds to test my docking setup for faults, and it also produced the analysis scripts and figures 1 to 5 from prompts I wrote. [Claude](http://claude.ai/) was used to edit and review the Markdown files and some of the Python code. [Gemini](https://gemini.google.com/) was used to find the causes of errors in code and PowerShell while I was working with the docking tools. The docking runs, the PyMOL checks, and the images `affinity_comparison.png` and `all_ligands.png` are my own work.
+I used AutoDock Vina, Open Babel, and PyMOL for the docking work, and all of the docking runs, PyMOL checks, and the affinity_comparison.png and all_ligands.png figures are mine. To help with the supporting workflow, I used Antigravity (from my own prompts) to generate decoy compounds, analysis scripts, and figures 1–5; Claude to review the Markdown docs and Python code; and Gemini to troubleshoot code and PowerShell errors
 
 ## Author
 
