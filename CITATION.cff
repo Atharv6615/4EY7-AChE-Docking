@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Docking of Five Ligands against Human Acetylcholinesterase (PDB 4EY7)"
+message: "If you use this work, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Atharv"
+    given-names: "R."
+    affiliation: "B.Sc. (Hons) Biotechnology, Shoolini University, Solan, Himachal Pradesh, India"
+abstract: >-
+  Rigid-receptor docking of donepezil, huperzine A, galantamine, tacrine and
+  rivastigmine against chain A of human acetylcholinesterase (PDB 4EY7) with
+  AutoDock Vina v1.2.7. Scores are computational predictions, not experimental
+  binding data.
+keywords:
+  - molecular docking
+  - acetylcholinesterase
+  - AutoDock Vina
+license: MIT
+date-released: "2026-12-20"
+repository-code: "https://github.com/Atharv6615/4EY7-AChE-Docking"

@@ -1,0 +1,6 @@
+rank,ligand_id,ligand_name,best_affinity_kcal_mol,worst_affinity_kcal_mol,affinity_range_kcal_mol,active_torsions,num_poses,source_file,log_file_present
+1,E20,Donepezil (E20),-12.214,-9.674,2.540,8,9,E20_out.pdbqt,not found in the folder
+2,HUP,Huperzine A (HUP),-9.862,-7.841,2.021,3,9,ligand_HUP.pdbqt,HUP_log.txt
+3,GNT,Galantamine (GNT),-9.648,-6.723,2.925,4,9,ligand_GNT.pdbqt,GNT_log.txt
+4,THA,Tacrine (THA),-8.772,-8.217,0.555,1,9,ligand_THA.pdbqt,THA_log.txt
+5,RIV,Rivastigmine (RIV),-8.083,-7.202,0.881,10,9,ligand_RIV.pdbqt,RIV_log.txt

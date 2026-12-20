@@ -1,0 +1,46 @@
+ligand_id,ligand_name,source_file,pose_rank,affinity_kcal_mol,rmsd_lb_angstrom,rmsd_ub_angstrom
+E20,Donepezil (E20),E20_out.pdbqt,1,-12.214,0.000,0.000
+E20,Donepezil (E20),E20_out.pdbqt,2,-11.626,3.971,9.024
+E20,Donepezil (E20),E20_out.pdbqt,3,-11.609,1.217,2.491
+E20,Donepezil (E20),E20_out.pdbqt,4,-11.022,1.346,2.017
+E20,Donepezil (E20),E20_out.pdbqt,5,-10.510,1.441,2.698
+E20,Donepezil (E20),E20_out.pdbqt,6,-9.798,2.512,4.305
+E20,Donepezil (E20),E20_out.pdbqt,7,-9.781,2.330,4.589
+E20,Donepezil (E20),E20_out.pdbqt,8,-9.772,3.439,10.262
+E20,Donepezil (E20),E20_out.pdbqt,9,-9.674,2.218,4.149
+HUP,Huperzine A (HUP),ligand_HUP.pdbqt,1,-9.862,0.000,0.000
+HUP,Huperzine A (HUP),ligand_HUP.pdbqt,2,-9.180,3.115,4.946
+HUP,Huperzine A (HUP),ligand_HUP.pdbqt,3,-9.050,2.863,4.629
+HUP,Huperzine A (HUP),ligand_HUP.pdbqt,4,-8.757,1.701,3.276
+HUP,Huperzine A (HUP),ligand_HUP.pdbqt,5,-8.512,2.588,4.236
+HUP,Huperzine A (HUP),ligand_HUP.pdbqt,6,-8.424,2.210,4.214
+HUP,Huperzine A (HUP),ligand_HUP.pdbqt,7,-8.354,3.309,4.847
+HUP,Huperzine A (HUP),ligand_HUP.pdbqt,8,-8.250,2.184,3.719
+HUP,Huperzine A (HUP),ligand_HUP.pdbqt,9,-7.841,8.705,10.775
+GNT,Galantamine (GNT),ligand_GNT.pdbqt,1,-9.648,0.000,0.000
+GNT,Galantamine (GNT),ligand_GNT.pdbqt,2,-9.471,3.369,5.831
+GNT,Galantamine (GNT),ligand_GNT.pdbqt,3,-8.745,1.942,3.763
+GNT,Galantamine (GNT),ligand_GNT.pdbqt,4,-8.310,2.549,4.571
+GNT,Galantamine (GNT),ligand_GNT.pdbqt,5,-7.973,8.844,11.777
+GNT,Galantamine (GNT),ligand_GNT.pdbqt,6,-7.691,2.898,5.468
+GNT,Galantamine (GNT),ligand_GNT.pdbqt,7,-7.422,2.957,4.927
+GNT,Galantamine (GNT),ligand_GNT.pdbqt,8,-7.293,9.009,11.498
+GNT,Galantamine (GNT),ligand_GNT.pdbqt,9,-6.723,8.642,11.233
+THA,Tacrine (THA),ligand_THA.pdbqt,1,-8.772,0.000,0.000
+THA,Tacrine (THA),ligand_THA.pdbqt,2,-8.761,6.069,8.791
+THA,Tacrine (THA),ligand_THA.pdbqt,3,-8.672,1.433,2.746
+THA,Tacrine (THA),ligand_THA.pdbqt,4,-8.607,5.910,8.534
+THA,Tacrine (THA),ligand_THA.pdbqt,5,-8.583,1.824,5.108
+THA,Tacrine (THA),ligand_THA.pdbqt,6,-8.423,1.791,2.333
+THA,Tacrine (THA),ligand_THA.pdbqt,7,-8.340,6.263,9.816
+THA,Tacrine (THA),ligand_THA.pdbqt,8,-8.324,2.026,5.039
+THA,Tacrine (THA),ligand_THA.pdbqt,9,-8.217,1.230,2.390
+RIV,Rivastigmine (RIV),ligand_RIV.pdbqt,1,-8.083,0.000,0.000
+RIV,Rivastigmine (RIV),ligand_RIV.pdbqt,2,-7.981,1.968,6.402
+RIV,Rivastigmine (RIV),ligand_RIV.pdbqt,3,-7.497,0.699,1.449
+RIV,Rivastigmine (RIV),ligand_RIV.pdbqt,4,-7.488,1.909,2.485
+RIV,Rivastigmine (RIV),ligand_RIV.pdbqt,5,-7.429,2.659,3.190
+RIV,Rivastigmine (RIV),ligand_RIV.pdbqt,6,-7.371,1.869,6.593
+RIV,Rivastigmine (RIV),ligand_RIV.pdbqt,7,-7.244,2.497,6.499
+RIV,Rivastigmine (RIV),ligand_RIV.pdbqt,8,-7.243,2.985,4.731
+RIV,Rivastigmine (RIV),ligand_RIV.pdbqt,9,-7.202,2.262,6.517

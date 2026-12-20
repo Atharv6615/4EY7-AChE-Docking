@@ -1,0 +1,45 @@
+# Local archive / review folder (never commit)
+delete/
+
+# Executables and binaries
+vina.exe
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+
+# Backups
+dock_backup*/
+*_backup/
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Temporary and intermediate files
+*.tmp
+*.swp
+*~
+*.log
+
+# Local working notes (not for the public repository)
+RUN_LOG.md
+GIT_COMMANDS.md
+REORGANISATION_PROPOSAL.md
+LICENSE.proposed
+ANALYSIS.md
+full work.pml
+humanized_md/
+public_repo_plan.md
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,10 @@
+receptor = receptor.pdbqt
+  center_x = -14.23
+  center_y = -43.79
+  center_z = 27.57
+  size_x = 20
+  size_y = 20
+  size_z = 20
+  exhaustiveness = 16
+  num_modes = 9
+  seed = 42
