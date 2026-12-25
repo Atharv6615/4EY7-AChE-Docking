@@ -10,7 +10,7 @@ All five ligands have been studied against acetylcholinesterase, and together th
 
 ## Methods
 
-I first inspected the 4EY7 structure in [PyMOL](https://pymol.org/). I kept chain A and removed the waters, glycans and other heteroatoms before converting the structure to `receptor.pdbqt`. The protein structure was downloaded as .pdb files from [RCSB PDB](https://www.rcsb.org/) website. The ligand structures were downloaded as .sdf files from [PubChem](https://pubchem.ncbi.nlm.nih.gov/) and converted to .pdbqt with [Open Babel](https://openbabel.org/index.html), run from PowerShell. I then docked each ligand with [Autodock Vina](https://github.com/forlilab/AutoDock-Vina) also run from PowerShell, using the settings in `data/config/conf.txt` (exhaustiveness 16, 9 modes, seed 42). Afterwards I loaded the docked poses into [PyMOL](https://pymol.org/) to check that they sat in the binding site and to check the RMSD.
+I first inspected the 4EY7 structure in [PyMOL](https://pymol.org/). I kept chain A and removed the waters, glycans and other heteroatoms before converting the structure to `receptor.pdbqt`. The protein structure was downloaded as .pdb files from [RCSB PDB](https://www.rcsb.org/) website. The ligand structures were downloaded as .sdf files from [PubChem](https://pubchem.ncbi.nlm.nih.gov/) and converted to .pdbqt with [Open Babel](https://openbabel.org/index.html), run from PowerShell. I then docked each ligand with [Autodock Vina](https://github.com/forlilab/AutoDock-Vina) also run from PowerShell, using the settings in `data/config/conf.txt` (exhaustiveness 16, 9 modes, seed 42). Afterwards I loaded the docked poses into [PyMOL](https://pymol.org/) and [UCSF ChimeraX](https://www.cgl.ucsf.edu/chimerax/) to verify binding-site localization, inspect ligand–residue contacts and interatomic distances, and check the RMSD.
 
 ## Results
 
@@ -33,6 +33,24 @@ Best score per ligand
 The five docked ligands in the binding site, viewed in PyMOL
 
 ![PyMOL structural view of the five docked ligands superimposed inside the chain A binding site of human AChE (PDB 4EY7)](figures/png/all_ligands.png)
+
+### 3D Active-Site Poses (UCSF ChimeraX)
+
+| Donepezil (E20) — -12.214 kcal/mol | Tacrine (THA) — -8.772 kcal/mol |
+| :---: | :---: |
+| ![E20 3D Pose](figures/png/01_E20_3d_pose_ChimeraX.png) | ![THA 3D Pose](figures/png/02_THA_3d_pose_ChimeraX.png) |
+
+| Huperzine A (HUP) — -9.862 kcal/mol | Galantamine (GNT) — -9.648 kcal/mol |
+| :---: | :---: |
+| ![HUP 3D Pose](figures/png/03_HUP_3d_pose_ChimeraX.png) | ![GNT 3D Pose](figures/png/04_GNT_3d_pose_ChimeraX.png) |
+
+| Rivastigmine (RIV) — -8.083 kcal/mol |
+| :---: |
+| ![RIV 3D Pose](figures/png/05_RIV_3d_pose_ChimeraX.png) |
+
+### 2D Protein–Ligand Interactions (BIOVIA Discovery Studio Visualizer 2025)
+
+![2D protein-ligand interaction panel for all five docked ligands exported from BIOVIA Discovery Studio Visualizer 2025](figures/png/07_all_2d_interactions_DiscoveryStudio.png)
 
 ## Docking runs
 
@@ -74,17 +92,17 @@ results/
 scripts/              extract_results.py, generate_figures.py, plot_scores.py, visualize_docking.pml
 figures/
   FIGURES.md          figure documentation and captions
-  png/                affinity_comparison.png, all_ligands.png, fig1 to fig5 (.png)
+  png/                01–05 ChimeraX 3D poses, 07 Discovery Studio 2D panel, affinity_comparison.png, all_ligands.png, fig1 to fig5 (.png)
   svg/                fig1 to fig5 (.svg)
 ```
 
 ## Limitations
 
-The receptor was held rigid and stripped of water. Each ligand was docked once with a single seed, so the runs give no measure of repeatability. No experimental binding data are included.
+The receptor was held rigid and stripped of water, and Chain B was removed to prevent steric interference. The active-site grid-box coordinates were determined from the co-crystallized donepezil (E20) ligand. Donepezil (E20) was first redocked and then docked again, whereas the remaining four ligands (huperzine A, galantamine, tacrine, and rivastigmine) were docked once with a single seed (42), providing no measure of repeatability for those runs. No experimental binding data are included. Minor score differences—such as the 0.214 kcal/mol gap between huperzine A and galantamine—fall within typical docking error margins and should be interpreted with caution.
 
 ## Software and AI assistance
 
-I used AutoDock Vina, Open Babel, and PyMOL for the docking work, and all of the docking runs, PyMOL checks, and the affinity_comparison.png and all_ligands.png figures are mine. To help with the supporting workflow, I used Antigravity (from my own prompts) to generate decoy compounds, analysis scripts, and figures 1–5; Claude to review the Markdown docs and Python code; and Gemini to troubleshoot code and PowerShell errors
+The docking work used [PyMOL](https://pymol.org/), [UCSF ChimeraX](https://www.cgl.ucsf.edu/chimerax/), [BIOVIA Discovery Studio Visualizer 2025](https://www.3ds.com/products/biovia/discovery-studio/visualization), [Open Babel](https://openbabel.org/index.html), and [AutoDock Vina](https://github.com/forlilab/AutoDock-Vina). All docking runs, PyMOL and ChimeraX inspections, the 3D active-site pose renders (`01`–`05`), the Discovery Studio 2D interaction exports, `affinity_comparison.png`, and `all_ligands.png` are my own work. [Claude](https://claude.ai/) was used to edit and review the Markdown files and some of the Python code. [Gemini](https://gemini.google.com/) was used to find the causes of errors in code and PowerShell while I was working with the docking tools.
 
 ## Author
 

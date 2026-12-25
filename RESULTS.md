@@ -28,21 +28,26 @@ Donepezil scored 2.352 kcal/mol lower than the next ligand. The receptor structu
 
 | File | What it shows |
 | --- | --- |
-| `affinity_comparison` | Best score for each ligand (bar chart made with `plot_scores.py`) |
+| `01_E20_3d_pose_ChimeraX` | Donepezil (E20) Pose 1 inside the 4EY7 active-site gorge, rendered in UCSF ChimeraX with the `PHE295` hydrogen bond labelled |
+| `02_THA_3d_pose_ChimeraX` | Tacrine (THA) Pose 1 inside the 4EY7 active-site gorge, rendered in UCSF ChimeraX with the `2.304 Å` hydrogen bond to `TYR124` |
+| `03_HUP_3d_pose_ChimeraX` | Huperzine A (HUP) Pose 1 inside the 4EY7 active-site gorge, rendered in UCSF ChimeraX |
+| `04_GNT_3d_pose_ChimeraX` | Galantamine (GNT) Pose 1 inside the 4EY7 active-site gorge, rendered in UCSF ChimeraX |
+| `05_RIV_3d_pose_ChimeraX` | Rivastigmine (RIV) Pose 1 inside the 4EY7 active-site gorge, rendered in UCSF ChimeraX |
+| `07_all_2d_interactions_DiscoveryStudio` | Combined 2D protein–ligand interaction panel for all five docked ligands, exported from BIOVIA Discovery Studio Visualizer 2025 |
+| `affinity_comparison` | **Figure 1** — Best score for each ligand (bar chart made with `plot_scores.py`) |
 | `all_ligands` | The five docked ligands in the binding site of chain A, viewed in PyMOL, with distances labelled in Å |
-| `fig1_best_affinity_bar` | Best score for each ligand |
 | `fig2_affinity_vs_pose_rank` | Score against pose rank for each ligand |
 | `fig3_affinity_heatmap` | Scores across ligands and pose ranks |
 | `fig4_rmsd_bounds` | Lower and upper RMSD bounds of poses 1 to 9 relative to pose 1, one panel per ligand |
 | `fig5_grid_box_schematic` | Top, front and side views of the search box, the receptor Cα atoms and the centroid of each ligand’s pose 1 |
 
-The images are in `figures/png/` (figures 1 to 5 also in `figures/svg/`).
+The images are in `figures/png/` (figures 2 to 5 also in `figures/svg/`).
 
 ### Figure 1 — Best score per ligand
 
-![Horizontal bar chart of best-ranked (pose 1) AutoDock Vina predicted binding affinities in kcal/mol for all five ligands against human AChE (PDB 4EY7, chain A)](figures/png/fig1_best_affinity_bar.png)
+![Horizontal bar chart comparing the best AutoDock Vina predicted binding score (kcal/mol) for each of the five docked ligands against human AChE (PDB 4EY7)](figures/png/affinity_comparison.png)
 
-*Figure 1.* Predicted pose 1 binding affinities (kcal/mol) returned by AutoDock Vina for the five docked ligands against human acetylcholinesterase (PDB 4EY7, chain A), sorted from most negative to least negative. Horizontal axis anchored at 0.0 kcal/mol. Values are computational predictions, not experimental binding measurements.
+*Figure 1.* Predicted pose 1 binding affinities (kcal/mol) returned by AutoDock Vina for the five docked ligands against human acetylcholinesterase (PDB 4EY7, chain A), sorted from most negative to least negative (`Human AChE (4EY7) docking panel`, generated with `plot_scores.py`). Values are computational predictions, not experimental binding measurements.
 
 ### Figure 2 — Predicted affinity versus pose rank
 
@@ -70,4 +75,8 @@ The images are in `figures/png/` (figures 1 to 5 also in `figures/svg/`).
 
 ## Limitations
 
-During receptor preparation, Chain B was removed to prevent steric interference with the binding pocket. Donepezil (E20) was docked in replicate runs alongside a generated decoy control, whereas the remaining ligands were evaluated in single docking runs. Accordingly, minor score differences—such as the 0.214 kcal/mol gap between Huperzine A and galantamine—fall within the typical margin of error of docking calculations and should be interpreted with caution.
+During receptor preparation, the receptor was held rigid, stripped of water, and Chain B was removed to prevent steric interference with the binding pocket. The active-site grid-box coordinates were determined using the co-crystallized donepezil (E20) ligand. Donepezil (E20) was first redocked and then docked again, whereas the remaining four ligands (HUP, GNT, THA, and RIV) were evaluated in single docking runs with a single seed (42). No experimental binding data are included. Accordingly, minor score differences—such as the 0.214 kcal/mol gap between huperzine A and galantamine—fall within the typical margin of error of docking calculations and should be interpreted with caution.
+
+## AI assistance
+
+[Antigravity](https://antigravity.google/) was used to produce figures 2 to 5 in this file (`fig2_affinity_vs_pose_rank.png`, `fig3_affinity_heatmap.png`, `fig4_rmsd_bounds.png`, and `fig5_grid_box_schematic.png`) from prompts I wrote. Figure 1 (`affinity_comparison.png`) is my own work.
